@@ -1,0 +1,6 @@
+# Original iPhone photos (contain GPS location data); convert to .jpg before adding
+*.heic
+*.HEIC
+
+# macOS
+.DS_Store

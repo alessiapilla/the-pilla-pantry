@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!--
+  - About Me text and photo: in this file.
+  - Recipes, sections and tab intros: in recipes.js.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pilla Pantry</title>
+  <meta name="description" content="The Pilla Pantry: Alessia Pilla's collection of favourite cooking and baking recipes.">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / TABS ===================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#/about" class="brand">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">The Pilla Pantry</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#/about" class="nav-link" data-nav="about">About Me</a>
+        <a href="#/cooking" class="nav-link" data-nav="cooking">Cooking</a>
+        <a href="#/baking" class="nav-link" data-nav="baking">Baking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- ===================== ABOUT ME ===================== -->
+    <section id="about" class="view">
+      <div class="about-hero">
+        <figure class="portrait">
+          <!-- EDIT: replace the placeholder div below with:
+               <img src="images/your-photo.jpg" alt="Alessia Pilla"> -->
+          <div class="ph ph-portrait"><span>Your photo</span></div>
+        </figure>
+
+        <div class="about-text">
+          <p class="kicker">About me</p>
+          <h1 class="display">Hi, I'm <em>Alessia</em>.</h1>
+          <p class="lede">I love spending time in the kitchen, whether I’m cooking dinner or baking something sweet. This is where I keep the recipes I make again and again.</p>
+          <p>I grew up surrounded by my parents’ and grandparents’ amazing cooking, so a love for food came naturally. I was always happiest in the kitchen, cooking and baking for my family. When I moved away for university, I started cooking for myself and became much more independent, trying new recipes and making old favourites my own.</p>
+          <p>Here you’ll find a mix of family favourites and recipes I’ve picked up along the way. They’re meant to be simple enough for everyday cooking, whether you’re feeding a family or cooking for one.</p>
+        </div>
+      </div>
+
+      <!-- EDIT: fill in your answers, then remove the comment lines around this block to show it
+      <dl class="kitchen-facts">
+        <div><dt>Favourite thing to cook</dt><dd>Dish</dd></div>
+        <div><dt>Favourite thing to bake</dt><dd>Bake</dd></div>
+        <div><dt>Go-to ingredient</dt><dd>Ingredient</dd></div>
+        <div><dt>Can't live without</dt><dd>Kitchen tool</dd></div>
+      </dl>
+      -->
+
+      <div class="doors">
+        <a href="#/cooking" class="door">
+          <span class="door-kicker" data-count="cooking"></span>
+          <span class="door-title">Cooking</span>
+          <span class="door-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="#/baking" class="door">
+          <span class="door-kicker" data-count="baking"></span>
+          <span class="door-title">Baking</span>
+          <span class="door-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Cooking, Baking and recipe pages are built from recipes.js -->
+    <div id="app" class="view" hidden></div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Alessia Pilla</p>
+      <p>The Pilla Pantry</p>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap">This site needs JavaScript turned on to show the recipes.</p></noscript>
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
