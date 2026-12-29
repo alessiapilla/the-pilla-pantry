@@ -1,6 +1,8 @@
 # The Pilla Pantry
 
-A recipe website I'm building from scratch with HTML, CSS and JavaScript, to keep the cooking and baking recipes I make again and again. It has an About Me page and Cooking and Baking tabs, each split into sections. Recipes are still being added.
+> **🚧 In progress:** the layout and pages are built, and I'm currently adding the recipes.
+
+A recipe website I'm building from scratch with HTML, CSS and JavaScript, to keep the cooking and baking recipes I make again and again. It has an About Me page and Cooking and Baking tabs, each split into sections.
 
 ## Viewing the Site
 
