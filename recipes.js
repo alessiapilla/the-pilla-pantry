@@ -45,7 +45,7 @@
 // The sentence shown under the big heading on each tab
 const TAB_INTROS = {
   cooking: "Everyday meals, from quick breakfasts to family dinners.",
-  baking: "Cookies, cakes, breads and pastries, from family classics to new favourites."
+  baking: "Cookies, cakes, breads and chocolate treats, from family classics to new favourites."
 };
 
 const RECIPES = {
@@ -60,6 +60,6 @@ const RECIPES = {
     { section: "Cookies", recipes: [] },
     { section: "Cakes", recipes: [] },
     { section: "Breads", recipes: [] },
-    { section: "Pies & Pastries", recipes: [] }
+    { section: "Chocolate Treats", recipes: [] }
   ]
 };
